@@ -23,14 +23,14 @@ Azure Web App, Azure OpenAI, Azure Speech, Cloud Architecture
 
 This repository shows the project overview, tech stack, and demo link. For full source code access, a live demo walkthrough, licensing, collaboration, or custom builds, please get in touch:
 
-📧 **adnan.balloch@outlook.com**
+📧 **dradnanballoch@gmail.com**
 
 ## About AutoMatrixLab
 
 AutoMatrixLab is a research, education, and industry platform of AI and automation applications built in-house on local NVIDIA infrastructure. Every app was designed and deployed in the open.
 
 🌐 Website: https://automatrixlab.com
-📧 Contact: adnan.balloch@outlook.com
+📧 Contact: dradnanballoch@gmail.com
 
 ---
 
